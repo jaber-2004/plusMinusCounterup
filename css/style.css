@@ -1,0 +1,66 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  background-color: #47331f;
+}
+.plusMinusCenter {
+  margin: 0 auto;
+  width: 700px;
+  justify-content: center;
+  margin-top: 20px;
+  display: flex;
+}
+.plusMinusCenter button {
+  padding: 20px 25px;
+  background-color: #f72b0f;
+  font-size: 30px;
+  color: white;
+  cursor: pointer;
+  border: none;
+  outline: none;
+  border-radius: 10px;
+}
+#plusBtn {
+  padding: 20px 25px;
+  background-color: green;
+  font-size: 30px;
+  color: white;
+  cursor: pointer;
+  border: none;
+  outline: none;
+  border-radius: 10px;
+}
+.plusMinusCenter h1 {
+  padding: 20px 25px;
+  background-color: #ffe6e6;
+  font-size: 30px;
+  color: black;
+  border-radius: 10px;
+  margin: 0 10px;
+}
+.counterCenter {
+  margin: 0 auto;
+  width: 700px;
+  justify-content: center;
+  margin-top: 70px;
+  display: flex;
+}
+.devOne {
+  padding: 15px 20px;
+  background-color: #b8edde;
+  text-align: center;
+  font-size: 20px;
+  border-radius: 10px;
+  margin-right: 20px;
+}
+.devTwo {
+  padding: 15px 20px;
+  background-color: #b8edde;
+  text-align: center;
+  font-size: 20px;
+  border-radius: 10px;
+  margin-right: 20px;
+  margin-top: -30px;
+}
